@@ -13,7 +13,7 @@ let resultadoAlcancado = readline.questionFloat('Resultado alcançado no períod
 
 console.log ('------------ META -----------')
 
-let metaMensal = 10.000
+let metaMensal = 10000
 
 let percentual = (resultadoAlcancado/metaMensal) * 100
 
